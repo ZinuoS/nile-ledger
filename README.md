@@ -9,6 +9,60 @@ Live at https://zinuos.github.io/nile-ledger/
 - **All the data** (`data/`): the counts, with every figure traceable to its papyri.
 - **Workbench** (`workbench/`, experimental): count, plot and model the data in the browser.
 
+## The workbench shorthand
+
+Type **who, when, what, function** in the command line and press Enter. Any part but the function can be left out, the order is fixed, and capitals do not matter.
+
+    OXY III WOM
+
+means: women and guardians in Oxyrhynchus, AD 200s.
+
+Every line opens into a full command, shown under the line and on the panel. The full command is what gets saved, shared and cited, and it can be edited.
+
+| Part | Codes |
+|---|---|
+| Who | `OXY` Oxyrhynchus, `KAR` Karanis, `TEB` Tebtynis, `PHIL` Philadelphia, `PTOL` Ptolemais Euergetis, `HERM` Hermopolis, `ELE` Elephantine, `MENA` Abu Mena, `THEB` Thebes (a district), `ARS` Arsinoite district, `EG` all Egypt (the default) |
+| When | Roman numerals for centuries: `III` is AD 200s, `IIBC` is the 100s BC, `III-V` is a range. Also `200s`, and `PTO`, `ROM`, `LATE` for the Ptolemaic, Roman and late antique periods |
+| What | `REC` receipts, `CON` contracts, `LET` private letters, `PET` petitions, `LOAN`, `SALE`, `LEASE`. The goods `WHEAT`, `WINE`, `OIL`, `BARLEY` work with `PRC` only |
+
+### The ten functions
+
+| Code | Shows |
+|---|---|
+| `DES` | A profile: how many papyri, when, what kinds, the biggest source, how much is dated and placed |
+| `TIME` | Count by century |
+| `MIX` | Kinds of text, as shares |
+| `GOLD` | Silver and gold by century, as shares, by sums and by papyri side by side |
+| `WOM` | Women with and without a guardian |
+| `PRC` | Prices, machine-read beside Harper's |
+| `MAP` | Papyri on the map |
+| `VS` | Two places side by side: `OXY VS KAR MIX` |
+| `TXT` | One papyrus: `TM21734 TXT` or `P.Oxy. 8 1112 TXT` |
+| `LIST` | The papyri behind the panel in front, sortable, with CSV |
+
+A line with no function gives the profile.
+
+### Flags, after the function
+
+| Flag | Does |
+|---|---|
+| `/1V` | One papyrus, one vote, so a long text counts once |
+| `/EX TM86376` | Leaves a text out |
+| `/N` | Counts, not shares |
+| `/25` | 25-year bins |
+
+### Working like a terminal
+
+- `> WOM` runs a function on the last selection.
+- `SAVE name` keeps a selection and `@name WOM` uses it. It lives only in your browser; "Save workspace" puts it in the file too.
+- Up and down arrows walk through past lines. F1 opens the cheat sheet. `HELP` lists the full commands.
+- Clicking a papyrus opens its card. "cite this" on a panel gives the shorthand, the full command, the data version, the date and a link.
+- A link can carry a line: `workbench/?q=OXY%20III%20WOM`.
+
+### The lesson
+
+A two-minute lesson inside the workbench answers one question, "Did women in Oxyrhynchus start acting without a guardian?", in six steps: `OXY DES`, `OXY III DES`, `OXY III WOM`, a click on a bar and then on a papyrus, `OXY III WOM /1V`, and "cite this". It is offered once on a first visit and then lives behind the "Lesson" button. It can be skipped at any step, and it puts back whatever was open before it started. Whether it was finished is remembered in your browser only.
+
 ## Read this first
 
 - A program read the Greek. **No papyrologist has checked the extraction.** Every figure is unverified.
