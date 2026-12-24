@@ -7,16 +7,16 @@
 <title>The Nile Ledger: workbench</title>
 <meta name="description" content="Count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Alegreya+Sans:wght@400;500;700&family=GFS+Didot&display=swap">
-  <script type="module" crossorigin src="../assets/workbench-Do11Z8l_.js"></script>
+  <script type="module" crossorigin src="../assets/workbench-CU-Jpg1z.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-BonPLR5H.js">
-  <link rel="stylesheet" crossorigin href="../assets/workbench-BMDUQoKC.css">
+  <link rel="stylesheet" crossorigin href="../assets/workbench-lt04S6cX.css">
 </head>
 <body>
 <header>
   <h1>The Nile Ledger workbench <small class="beta">Experimental</small></h1>
   <nav aria-label="Pages"><a href="../data/">All the data</a><a href="../voyage/">The voyage</a><a href="https://github.com/ZinuoS/nile-ledger/issues" target="_blank" rel="noopener">Report a mistake</a></nav>
   <label>Start from <select id="starter"><option value="">a starter…</option></select></label>
-  <button id="sql">SQL</button><button id="share">Copy link</button><button id="save">Save workspace</button><label class="file">Open workspace<input id="open" type="file" accept=".json"></label>
+  <button id="f1">Cheat sheet</button><button id="lesson">Lesson</button><button id="sql">SQL</button><button id="share">Copy link</button><button id="save">Save workspace</button><label class="file">Open workspace<input id="open" type="file" accept=".json"></label>
   <p id="unv">Unverified: a program read the Greek and no papyrologist has checked it. Every result is an association among surviving texts.</p>
 </header>
 <main>
@@ -26,8 +26,10 @@
 </main>
 <div id="pyask" role="alertdialog" aria-labelledby="pyq" hidden><p id="pyq">This needs the statistics engine: Python, about 40 MB, loaded once from cdn.jsdelivr.net (Pyodide 0.26.4). Nothing has been loaded yet.</p><button id="pyyes">Load it and run</button><button id="pyno">Not now</button></div>
 <footer>
+  <div id="lstrip" role="region" aria-label="Lesson" hidden></div>
   <div id="hint" role="listbox" aria-label="Suggestions"></div>
-  <form id="line"><label for="cmd">Command</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="COUNT papyrus BY century WHERE place=Karanis      (press / to come here, type HELP for the list)"><button>Run</button></form>
+  <form id="line"><label for="cmd">Command</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="OXY III WOM   (who, when, what, function. F1 for the codes, HELP for full commands)"><button>Run</button></form>
+  <div id="und" aria-live="polite"></div>
   <p id="status" role="status"></p>
 </footer>
 </body>
