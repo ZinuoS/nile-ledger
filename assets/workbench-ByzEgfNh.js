@@ -1,4 +1,4 @@
-import{o as e}from"./chrome-DEAY643i.js";var t=`# Runs in the browser through Pyodide. Every estimate comes from statsmodels or scipy; nothing here solves a model by hand
+import{o as e}from"./chrome-BkxfnPOD.js";var t=`# Runs in the browser through Pyodide. Every estimate comes from statsmodels or scipy; nothing here solves a model by hand
 # except firth(), which uses numpy's own linear algebra and is marked as not checked against a reference.
 import json, re, warnings
 import numpy as np, pandas as pd
