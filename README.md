@@ -1,15 +1,18 @@
-# The Nile Ledger (beta)
+# The Nile Ledger (v0.1)
 
 A site for exploring 61,249 papyri and ostraca found in Egypt, from the 300s BC to the 900s AD.
 
 Live at https://zinuos.github.io/nile-ledger/
 
-- **Opening**: a paper theatre of the Nile, cut from ancient objects.
-- **Voyage** (`voyage/`): eight towns, each with a guessing game drawn from the counts.
-- **All the data** (`data/`): the counts, with every figure traceable to its papyri.
-- **Workbench** (`workbench/`, experimental): count, plot and model the data in the browser.
+- **Opening**: a paper theatre of the Nile, cut from ancient objects, with three doors.
+- **Sail** (`voyage/`): eight towns, each with a guessing game drawn from the counts.
+- **Read** (`data/`): the counts, with every figure traceable to its papyri.
+- **Ask the papyri** (`workbench/`): type a question, get a chart. Count, plot and model the data in the browser.
+- **About** (`about/`): who made it, how to cite it, and the credits.
 
-## The workbench shorthand
+To cite: Shi, Z. (2026). The Nile Ledger, version 0.1. https://zinuos.github.io/nile-ledger/ (see [CITATION.cff](CITATION.cff)).
+
+## The shorthand in Ask the papyri
 
 Type **who, when, what, function** in the command line and press Enter. Any part but the function can be left out, the order is fixed, and capitals do not matter.
 
@@ -61,7 +64,7 @@ A line with no function gives the profile.
 
 ### The lesson
 
-A two-minute lesson inside the workbench answers one question, "Did women in Oxyrhynchus start acting without a guardian?", in six steps: `OXY DES`, `OXY III DES`, `OXY III WOM`, a click on a bar and then on a papyrus, `OXY III WOM /1V`, and "cite this". It is offered once on a first visit and then lives behind the "Lesson" button. It can be skipped at any step, and it puts back whatever was open before it started. Whether it was finished is remembered in your browser only.
+A two-minute lesson inside Ask the papyri answers one question, "Did women in Oxyrhynchus start acting without a guardian?", in six steps: `OXY DES`, `OXY III DES`, `OXY III WOM`, a click on a bar and then on a papyrus, `OXY III WOM /1V`, and "cite this". It is offered once on a first visit and then lives behind the "Lesson" button. It can be skipped at any step, and it puts back whatever was open before it started. Whether it was finished is remembered in your browser only.
 
 ## Read this first
 
@@ -80,7 +83,7 @@ This repository holds the built site only: static HTML, CSS, JavaScript, images,
 Two things are fetched from other hosts when a page is open:
 
 - The typefaces (Forum, Alegreya Sans, GFS Didot) come from Google Fonts.
-- The workbench's statistics engine (Pyodide 0.26.4, about 40 MB) comes from cdn.jsdelivr.net, and only after the visitor agrees to load it.
+- The statistics engine of Ask the papyri (Pyodide 0.26.4, about 40 MB) comes from cdn.jsdelivr.net, and only after the visitor agrees to load it.
 
 ## Data and credits
 

@@ -1,20 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root="../">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Nile Ledger">
+<meta property="og:title" content="The Nile Ledger: Ask the papyri">
+<meta property="og:description" content="Type a question, get a chart: count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
+<meta property="og:url" content="https://zinuos.github.io/nile-ledger/workbench/">
+<meta property="og:image" content="https://zinuos.github.io/nile-ledger/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A paper boat on a mosaic river, with towers and a row of silver and gold coins, cut from photographs of ancient objects.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Nile Ledger: workbench</title>
-<meta name="description" content="Count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
+<title>The Nile Ledger: Ask the papyri</title>
+<meta name="description" content="Type a question, get a chart: count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Alegreya+Sans:wght@400;500;700&family=GFS+Didot&display=swap">
-  <script type="module" crossorigin src="../assets/workbench-DXPjy32n.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-BonPLR5H.js">
-  <link rel="stylesheet" crossorigin href="../assets/workbench-DCADgmjC.css">
+  <script type="module" crossorigin src="../assets/workbench-DCK9SS5T.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/chrome-DEAY643i.js">
+  <link rel="stylesheet" crossorigin href="../assets/chrome-BQtVVVRm.css">
+  <link rel="stylesheet" crossorigin href="../assets/workbench-C86oDbQk.css">
 </head>
 <body>
 <header>
-  <h1>The Nile Ledger workbench <small class="beta">Experimental</small></h1>
-  <nav aria-label="Pages"><a href="../data/">All the data</a><a href="../voyage/">The voyage</a><a href="https://github.com/ZinuoS/nile-ledger/issues" target="_blank" rel="noopener">Report a mistake</a></nav>
+  <h1>Ask the papyri</h1>
+  <nav aria-label="Pages"><a href="https://github.com/ZinuoS/nile-ledger/issues" target="_blank" rel="noopener">Report a mistake</a></nav>
   <label>Start from <select id="starter"><option value="">a starter…</option></select></label>
   <button id="f1">Cheat sheet</button><button id="lesson">Lesson</button><button id="sql">SQL</button><button id="share">Copy link</button><button id="save">Save workspace</button><label class="file">Open workspace<input id="open" type="file" accept=".json"></label>
   <p id="unv">Unverified: a program read the Greek and no papyrologist has checked it. Every result is an association among surviving texts.</p>
@@ -30,6 +41,7 @@
   <div id="hint" role="listbox" aria-label="Suggestions"></div>
   <form id="line"><label for="cmd">Command</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="OXY III WOM   (who, when, what, function. F1 for the codes, HELP for full commands)"><button>Run</button></form>
   <div id="und" aria-live="polite"></div>
+  <div data-sig></div>
   <p id="status" role="status"></p>
 </footer>
 </body>

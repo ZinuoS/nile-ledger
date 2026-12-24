@@ -27,7 +27,7 @@ Each piece of the scenery is cut from a photograph of one of these objects.
  Pieces: vine.
 - **Votive arm and hand of Zeus Sabazios, bronze**, Italy, AD 1 to 200. Not made in Egypt. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1970.95  
  Pieces: arm.
-- **Female head, limestone**, Egypt, 400s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1955.59  
+- **Female head, limestone**, Egypt, 400s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. The museum's own page was unavailable on 23 Dec 2026, so this links its open-access record. https://openaccess-api.clevelandart.org/api/artworks/1955.59  
  Pieces: smile, smile_j.
 - **Border of heads and palmettes from a large hanging**, Antinoë, Egypt, 500s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1960.273  
  Pieces: clerks, clerks2.
@@ -57,7 +57,7 @@ Each piece of the scenery is cut from a photograph of one of these objects.
  Pieces: arbour, drinkers, flower, lotusboat.
 - **Dancing Pan**, Egypt, about 350 to 500. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1955.68  
  Pieces: pan, pan_j.
-- **Curtain fragment with panthers**, Antinoë, Egypt, 500s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1980.31  
+- **Curtain fragment with panthers**, Antinoë, Egypt, 500s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. The museum's own page was unavailable on 23 Dec 2026, so this links its open-access record. https://openaccess-api.clevelandart.org/api/artworks/1980.31  
  Pieces: medal, panther, roundel.
 - **Tetradrachm of Antoninus Pius**, Alexandria, Egypt, 150/151. Yale University Art Gallery, object 119042. No copyright in the US, Yale University Art Gallery. https://artgallery.yale.edu/collections/objects/119042  
  Pieces: silver.
@@ -75,4 +75,4 @@ Each piece of the scenery is cut from a photograph of one of these objects.
 ## Typefaces and software
 
 - Forum, Alegreya Sans and GFS Didot, served by Google Fonts (SIL Open Font License).
-- React, three.js and @react-three/fiber (MIT). Pyodide, statsmodels and their dependencies, loaded by the workbench on request.
+- React, three.js and @react-three/fiber (MIT). Pyodide, statsmodels and their dependencies, loaded by Ask the papyri on request.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this site, please cite it as below."
+type: software
+title: "The Nile Ledger"
+version: "0.1"
+authors:
+  - family-names: Shi
+    given-names: Zinuo
+url: "https://zinuos.github.io/nile-ledger/"
+repository-code: "https://github.com/ZinuoS/nile-ledger"
+preferred-citation:
+  type: website
+  title: "The Nile Ledger"
+  version: "0.1"
+  year: 2026
+  authors:
+    - family-names: Shi
+      given-names: Zinuo
+  url: "https://zinuos.github.io/nile-ledger/"
