@@ -5,7 +5,12 @@
 - A. Ainouche, OIKONOMIA-DB, https://huggingface.co/datasets/ainouche-abderahmane/oikonomia-db (CC BY 3.0). Machine-read from the Duke Databank of Documentary Papyri; not checked by a papyrologist.
 - Heidelberger Gesamtverzeichnis der griechischen Papyrusurkunden Ägyptens (HGV) and the Duke Databank of Documentary Papyri (DDbDP), via papyri.info, https://github.com/papyri/idp.data (CC BY 3.0).
 - K. Harper, “Database of Prices, Wages, and Rents for Roman Egypt from the First through Seventh Centuries CE”, DARMC Scholarly Data Series 2016-5 (CC BY-NC-SA 4.0). See also K. Harper, “People, Plagues, and Prices in the Roman World: The Evidence from Egypt”, Journal of Economic History 76 (2016).
-- Pleiades, https://pleiades.stoa.org (CC BY 3.0), for the coordinates of places. Natural Earth, https://www.naturalearthdata.com (public domain), for the outline of Egypt and the Nile.
+- Pleiades, https://pleiades.stoa.org (CC BY 3.0), for the coordinates of places. Natural Earth, https://www.naturalearthdata.com (public domain), for the outline of Egypt and the Nile, and the coastline behind the map of inscriptions.
+
+## Inscription data (the lab)
+
+- V. Kaše, P. Heřmánková and A. Sobotková, LIRE: Latin Inscriptions of the Roman Empire, version 3.0 (SDAM project, Aarhus University, 2023), doi:10.5281/zenodo.8431452 (CC BY 4.0 on its record). Used for the lab on Latin inscriptions: dates, places and types only, no texts. A model assigned many of the types.
+- LIRE is built from the Epigraphic Database Heidelberg (EDH), https://edh.ub.uni-heidelberg.de, and the Epigraphik-Datenbank Clauss/Slaby (EDCS), https://edcs.hist.uzh.ch.
 
 ## Images
 

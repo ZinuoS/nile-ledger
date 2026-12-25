@@ -15,7 +15,8 @@ Copyright 2026, the author of The Nile Ledger. No open licence has been chosen f
 | Duke Databank of Documentary Papyri (DDbDP), via papyri.info: lines of Greek text | the pages that quote them | CC BY 3.0 |
 | K. Harper, "Database of Prices, Wages, and Rents for Roman Egypt from the First through Seventh Centuries CE", DARMC Scholarly Data Series 2016-5 | `data/wb/harper.json` only | CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/ |
 | Pleiades: coordinates of places | inside the pages and `data/wb/map.json` | CC BY 3.0 |
-| Natural Earth: outline of Egypt and the Nile | `data/wb/map.json` and inside the pages | public domain |
+| Natural Earth: outline of Egypt and the Nile; the coastline behind the map of inscriptions | `data/wb/map.json`, `data/lat_land.json` and inside the pages | public domain |
+| LIRE v3.0 (V. Kaše, P. Heřmánková, A. Sobotková; doi:10.5281/zenodo.8431452), built from EDH and EDCS: dates, places and types of Latin inscriptions, no texts | `data/lat.json` | CC BY 4.0 on its Zenodo record |
 
 Corrections made to OIKONOMIA-DB for this site are listed on the site. The source files themselves were not changed.
 
