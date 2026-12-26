@@ -40,7 +40,7 @@ Each piece of the scenery is cut from a photograph of one of these objects.
  Pieces: lady, wing.
 - **Two fragments from a curtain: dolphins**, Egypt, 400s to 500s. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/1982.82  
  Pieces: linen.
-- **Mosaic glass inlay with a theatre mask**, Egypt, about 50 BC to AD 100. Its mouth is lost. The jaw that moves is plain paper, added by us. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/2026.16  
+- **Mosaic glass inlay with a theatre mask**, Egypt, about 50 BC to AD 100. Its mouth is lost. The jaw that moves is plain paper, added for this site. Cleveland Museum of Art. CC0 (Open Access), as the museum catalogue stated on 22 Dec 2026. https://clevelandart.org/art/2026.16  
  Pieces: mask, mask_j.
 - **The Nile mosaic of Palestrina, section 17 (detail)**, Palestrina, Italy, about 100 BC. A Roman picture of Egypt, made in Italy. This piece was cut out of the photo and its colour strengthened. Museo Archeologico Nazionale di Palestrina; photo from Wikimedia Commons. Public domain, as the photo's Wikimedia Commons page states (its licence tag is PD-Art). Uploaded by WolfgangRieger in 2009 and re-edited by Mharrsch in 2020; scanned from B. Andrae, Antike Bildmosaiken (Mainz 2003), p. 103. https://commons.wikimedia.org/wiki/File:Praeneste_-_Nile_Mosaic_-_Section_17_-_Detail.jpg  
  Pieces: bird1, bird2, dove, gate, lotus, palm, reeds, reeds2, sail, skiff, strip-sail, strip-water, tower, water1, water2, water3, wtile.
