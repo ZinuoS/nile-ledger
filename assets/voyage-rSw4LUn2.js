@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./voyage-4bIQYdLu.js","./coins-ZWYuxoLu.js","./rolldown-runtime-BLXQ4ufn.js","./empty-chips-CXmd-Gx_.js","./credits-CEu4WSGW.js","./voyage-fTJjK8zf.css"])))=>i.map(i=>d[i]);
+import{n as e,o as t,s as n}from"./chrome-qUcfa3t-.js";import{t as r}from"./preload-helper-R788qrqa.js";t(`voyage`),e?r(()=>import(`./voyage-4bIQYdLu.js`),__vite__mapDeps([0,1,2,3,4,5]),import.meta.url):n();

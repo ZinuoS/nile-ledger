@@ -17,3 +17,16 @@ preferred-citation:
     - family-names: Shi
       given-names: Zinuo
   url: "https://zinuos.github.io/nile-ledger/"
+references:
+  - type: data
+    title: "LIRE: Latin Inscriptions of the Roman Empire"
+    version: "3.0"
+    year: 2023
+    doi: "10.5281/zenodo.8431452"
+    authors:
+      - family-names: Kaše
+        given-names: Vojtěch
+      - family-names: Heřmánková
+        given-names: Petra
+      - family-names: Sobotková
+        given-names: Adéla

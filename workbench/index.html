@@ -5,7 +5,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Nile Ledger">
 <meta property="og:title" content="The Nile Ledger: Ask the papyri">
-<meta property="og:description" content="Type a question, get a chart: count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
+<meta property="og:description" content="Type a plain sentence or a short code to count and chart 61,249 papyri found in Egypt, with the texts behind every count. A program read the Greek; no papyrologist has checked it.">
 <meta property="og:url" content="https://zinuos.github.io/nile-ledger/workbench/">
 <meta property="og:image" content="https://zinuos.github.io/nile-ledger/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -14,33 +14,43 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- The first table starts down with the script, not after it. -->
+<link rel="preload" as="fetch" crossorigin href="../data/wb/pack/first.json">
 <title>The Nile Ledger: Ask the papyri</title>
-<meta name="description" content="Type a question, get a chart: count, plot and model 61,249 papyri found in Egypt. A program read the Greek; no papyrologist has checked it.">
+<meta name="description" content="Type a plain sentence or a short code to count and chart 61,249 papyri found in Egypt, with the texts behind every count. A program read the Greek; no papyrologist has checked it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Alegreya+Sans:wght@400;500;700&family=GFS+Didot&display=swap">
-  <script type="module" crossorigin src="../assets/workbench-BzTJwZcR.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/chrome-Bl1p97_n.js">
-  <link rel="stylesheet" crossorigin href="../assets/chrome-DYtaHm4r.css">
-  <link rel="stylesheet" crossorigin href="../assets/workbench-C86oDbQk.css">
+  <script type="module" crossorigin src="../assets/workbench-rT4iQYi8.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/chrome-qUcfa3t-.js">
+  <link rel="modulepreload" crossorigin href="../assets/corpora-Bf29ahRA.js">
+  <link rel="modulepreload" crossorigin href="../assets/bar-CC8ZV5wS.js">
+  <link rel="stylesheet" crossorigin href="../assets/chrome-CIuqp0n1.css">
+  <link rel="stylesheet" crossorigin href="../assets/bar-Dzu7XViO.css">
+  <link rel="stylesheet" crossorigin href="../assets/workbench-BxbfL4-_.css">
 </head>
 <body>
+<noscript><p style="margin:0;padding:18px 20px;background:#EFE7D8;color:#17130F;font:18px/1.4 system-ui,sans-serif">This page counts and draws with JavaScript, which is switched off in this browser. <a style="color:#A82C1A" href="../about/">About the site and its sources</a> can be read without it.</p></noscript>
 <header>
-  <h1 id="h1">Ask the papyri</h1>
-  <nav aria-label="Pages"><a href="https://github.com/ZinuoS/nile-ledger/issues" target="_blank" rel="noopener">Report a mistake</a></nav>
-  <label>Start from <select id="starter"><option value="">a starter…</option></select></label>
-  <button id="f1">Cheat sheet</button><button id="lesson">Lesson</button><button id="sql">SQL</button><button id="share">Copy link</button><button id="save">Save workspace</button><label class="file">Open workspace<input id="open" type="file" accept=".json"></label>
-  <p id="unv">Unverified: a program read the Greek and no papyrologist has checked it. Every result is an association among surviving texts.</p>
+  <div id="ask">
+    <div id="askhead"><h1 id="h1">Ask the papyri</h1><p id="why">Type a sentence or a code. Get a chart and the papyri behind it.</p></div>
+    <div id="lstrip" role="region" aria-label="Lesson" hidden></div>
+    <div id="qbar">
+      <form id="line"><label for="cmd">A place, a time and a topic, as a plain sentence or in codes</label><input id="cmd" aria-label="A place, a time and a topic, as a plain sentence or in codes" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button>Run</button></form>
+    </div>
+    <div id="hint" role="listbox" aria-label="Suggestions"></div>
+    <div id="und" aria-live="polite"></div>
+    <button id="more" aria-expanded="false" aria-controls="moretools build">More tools</button>
+    <p id="unv">Unverified: a program read the Greek and no papyrologist has checked it. Every result is an association among surviving texts.</p>
+  </div>
+  <div id="moretools" role="group" aria-label="More tools" hidden><button id="f1">Cheat sheet</button><button id="lesson">Lesson</button><button id="share">Copy link</button><label>Start from <select id="starter"><option value="">a starter…</option></select></label><button id="sql">SQL</button><button id="save">Save workspace</button><label class="file">Open workspace<input id="open" type="file" accept=".json"></label><a href="https://github.com/ZinuoS/nile-ledger/issues" target="_blank" rel="noopener">Report a mistake</a></div>
 </header>
 <main>
-  <aside id="build" aria-label="Build a command"></aside>
+  <aside id="build" aria-label="Build a command" hidden></aside>
   <section id="panels" aria-label="Results" aria-live="polite"></section>
   <aside id="docs" aria-label="Papyri behind the mark"><h2>Papyri</h2><p>Click a bar, a point or a table cell to list the papyri behind it.</p></aside>
 </main>
 <div id="pyask" role="alertdialog" aria-labelledby="pyq" hidden><p id="pyq">This needs the statistics engine: Python, about 40 MB, loaded once from cdn.jsdelivr.net (Pyodide 0.26.4). Nothing has been loaded yet.</p><button id="pyyes">Load it and run</button><button id="pyno">Not now</button></div>
 <footer>
-  <div id="lstrip" role="region" aria-label="Lesson" hidden></div>
-  <div id="hint" role="listbox" aria-label="Suggestions"></div>
-  <form id="line"><label for="cmd">Command</label><input id="cmd" autocomplete="off" spellcheck="false" placeholder="OXY III WOM   (who, when, what, function. F1 for the codes, HELP for full commands)"><button>Run</button></form>
-  <div id="und" aria-live="polite"></div>
   <div data-sig></div>
   <p id="status" role="status"></p>
 </footer>

@@ -1,13 +1,13 @@
 # The Nile Ledger (v0.1)
 
-A site for exploring 61,249 papyri and ostraca found in Egypt, from the 300s BC to the 900s AD.
+A site for exploring 61,249 papyri and ostraca found in Egypt, from the 300s BC to the 1000s AD.
 
 Live at https://zinuos.github.io/nile-ledger/
 
-- **Opening**: a paper theatre of the Nile, cut from ancient objects, with three doors.
-- **Sail** (`voyage/`): eight towns, each with a guessing game drawn from the counts.
-- **Read** (`data/`): the counts, with every figure traceable to its papyri.
-- **Ask the papyri** (`workbench/`): type a question, get a chart. Count, plot and model the data in the browser.
+- **Home**: one question answered with its chart, three more to run, and a paper theatre of the Nile, cut from ancient objects, with three doors.
+- **Ask** (`workbench/`): pick a question or type a code, and get a chart and the papyri behind it. Count, plot and model the data in the browser.
+- **Browse** (`data/`): every count on one page, by town and century, each traceable to its papyri.
+- **Sail** (`voyage/`): a guessing game in eight towns, drawn from the counts.
 - **About** (`about/`): who made it, how to cite it, and the credits.
 
 To cite: Shi, Z. (2026). The Nile Ledger, version 0.1. https://zinuos.github.io/nile-ledger/ (see [CITATION.cff](CITATION.cff)).
@@ -54,6 +54,10 @@ A line with no function gives the profile.
 | `/N` | Counts, not shares |
 | `/25` | 25-year bins |
 
+### Latin inscriptions
+
+A line that starts with `LAT` asks a second collection: 182,851 Latin inscriptions from LIRE v3.0, a lab. The order is the same: `LAT BRIT II MIX` is the types of inscription in Britannia, AD 100s. `LAT` alone lists its codes. `DES`, `TIME`, `MIX`, `MAP`, `VS`, `LIST` and `TXT` work; prices, gold, guardians, models and exports are for the papyri only. `TIME` shares each inscription over the centuries its date range touches; `/MID` counts it whole, in the century of the middle of its range.
+
 ### Working like a terminal
 
 - `> WOM` runs a function on the last selection.
@@ -90,7 +94,8 @@ Two things are fetched from other hosts when a page is open:
 See [CREDITS.md](CREDITS.md) for every source, and [LICENSE.md](LICENSE.md) for the terms. In short:
 
 - Papyrus data: OIKONOMIA-DB by A. Ainouche (CC BY 3.0), with dates, places, titles and Greek lines from the Heidelberger Gesamtverzeichnis and the Duke Databank of Documentary Papyri via papyri.info (CC BY 3.0).
-- Wheat prices in `data/wb/harper.json`: K. Harper, "Database of Prices, Wages, and Rents for Roman Egypt" (CC BY-NC-SA 4.0). Non-commercial use only, share alike.
+- Latin inscriptions in `data/lat.json`: LIRE v3.0 by V. Kaše, P. Heřmánková and A. Sobotková (CC BY 4.0 on its Zenodo record), built from EDH (CC BY-SA 4.0) and EDCS (its site claims copyright and names no licence). No texts.
+- Wheat prices in `data/wb/harper.json` and in `data/wb/pack/harper.json`, the same table as Ask fetches it: K. Harper, "Database of Prices, Wages, and Rents for Roman Egypt" (CC BY-NC-SA 4.0). Non-commercial use only, share alike.
 - Images: museum open-access and public-domain photographs, each credited on the site.
 
 The site is free to use and non-commercial.
